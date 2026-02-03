@@ -1,4 +1,4 @@
-##I'm Josh
+I'm Josh
 
-About Me
+**About Me** \
 go to my [website](https://joshuawere.com)
